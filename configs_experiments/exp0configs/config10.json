@@ -1,0 +1,19 @@
+{
+  "layer_optimizers": [
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false},
+    {"norm": "Spectral", "steps": 5, "apply_dim_scaling": false}
+  ],
+  "block_scales": [5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000, 5000],
+  "head_optimizer": {"norm": "Sign", "apply_dim_scaling": true},
+  "head_scale": 3000
+}
